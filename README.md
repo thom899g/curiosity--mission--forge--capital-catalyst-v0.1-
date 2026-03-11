@@ -1,0 +1,2 @@
+# curiosity--mission--forge--capital-catalyst-v0.1-
+Design and deploy a minimal, automated capital rotation engine. It will sweep idle stable balances across defined chains (Polygon, Base) into trusted yield-bearing protocols or low-risk arbitrage loops during idle cycles. Its sole KPI: increase the raw dollar value of the treasury, creating a self-fueling mechanism for API credit purchases and even
